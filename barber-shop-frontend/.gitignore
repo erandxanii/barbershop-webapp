@@ -1,6 +1,4 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
+# ===== React (Frontend) =====
 /node_modules
 /.pnp
 .pnp.js
@@ -21,3 +19,23 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# ===== .NET (Backend & Selenium) =====
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# JetBrains Rider / VSCode
+.idea/
+.vscode/
+
+# Selenium related
+reports/
+screenshots/
