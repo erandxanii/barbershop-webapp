@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\models\\berberi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\models\\berberi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\controllers\\berberiloginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\controllers\\berberiloginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\migrations\\20250528005741_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\migrations\\20250528005741_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\barber-shop-frontend\\node_modules\\@babel\\core\\lib\\config\\files\\package.js.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\controllers\\klientetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\controllers\\klientetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\controllers\\berberetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\controllers\\berberetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\controllers\\rezervimetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\controllers\\rezervimetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\data\\barberdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\data\\barberdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\data\\barberdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\data\\barberdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\barberapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\barberapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|c:\\users\\admin\\onedrive\\desktop\\barbershop webapp\\berberhane\\barberapi\\barberapi\\barberapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C2B8F9E8-B168-40E6-A5AA-4B32ADCE0C2C}|BarberAPI\\BarberAPI.csproj|solutionrelative:barberapi\\barberapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BarberAPI",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\BarberAPI.csproj",
+              "RelativeDocumentMoniker": "BarberAPI\\BarberAPI.csproj",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\BarberAPI.csproj",
+              "RelativeToolTip": "BarberAPI\\BarberAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-28T01:00:09.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250528005741_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Migrations\\20250528005741_InitialCreate.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\Migrations\\20250528005741_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Migrations\\20250528005741_InitialCreate.cs",
+              "RelativeToolTip": "BarberAPI\\Migrations\\20250528005741_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T00:57:42.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Program.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Program.cs",
+              "RelativeToolTip": "BarberAPI\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T00:32:42.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BarberAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BarberAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-28T01:49:13.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\WeatherForecastController.cs",
+              "RelativeToolTip": "BarberAPI\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T01:50:07.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "BarberAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\appsettings.json",
+              "RelativeToolTip": "BarberAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-28T00:53:05.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Berberi.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Models\\Berberi.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\Models\\Berberi.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Models\\Berberi.cs",
+              "RelativeToolTip": "BarberAPI\\Models\\Berberi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T23:05:50.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BerberetController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Controllers\\BerberetController.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\Controllers\\BerberetController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Controllers\\BerberetController.cs",
+              "RelativeToolTip": "BarberAPI\\Controllers\\BerberetController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwDwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T02:03:47.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BarberDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\data\\BarberDbContext.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\data\\BarberDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\data\\BarberDbContext.cs",
+              "RelativeToolTip": "BarberAPI\\data\\BarberDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T23:11:09.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BerberiLoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Controllers\\BerberiLoginRequest.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\Controllers\\BerberiLoginRequest.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Controllers\\BerberiLoginRequest.cs",
+              "RelativeToolTip": "BarberAPI\\Controllers\\BerberiLoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T00:08:40.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RezervimetController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Controllers\\RezervimetController.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\Controllers\\RezervimetController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Controllers\\RezervimetController.cs",
+              "RelativeToolTip": "BarberAPI\\Controllers\\RezervimetController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowFAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T00:17:02.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KlientetController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Controllers\\KlientetController.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\Controllers\\KlientetController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\Controllers\\KlientetController.cs",
+              "RelativeToolTip": "BarberAPI\\Controllers\\KlientetController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAEwFgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T00:36:12.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "package.js.map",
+              "DocumentMoniker": "C:\\Users\\Admin\\barber-shop-frontend\\node_modules\\@babel\\core\\lib\\config\\files\\package.js.map",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\barber-shop-frontend\\node_modules\\@babel\\core\\lib\\config\\files\\package.js.map",
+              "ToolTip": "C:\\Users\\Admin\\barber-shop-frontend\\node_modules\\@babel\\core\\lib\\config\\files\\package.js.map",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\barber-shop-frontend\\node_modules\\@babel\\core\\lib\\config\\files\\package.js.map",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-30T16:31:32.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BarberAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\BarberAPI.csproj",
+              "RelativeDocumentMoniker": "BarberAPI\\BarberAPI.csproj",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\BarberAPI.csproj",
+              "RelativeToolTip": "BarberAPI\\BarberAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-28T00:22:22.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BarberDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\data\\BarberDbContextFactory.cs",
+              "RelativeDocumentMoniker": "BarberAPI\\data\\BarberDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Barbershop WEBAPP\\berberhane\\BarberAPI\\BarberAPI\\data\\BarberDbContextFactory.cs",
+              "RelativeToolTip": "BarberAPI\\data\\BarberDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T00:33:51.299Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
